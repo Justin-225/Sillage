@@ -6,6 +6,14 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		55F6A67830D6E07F00A30E6A /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = 55F6A67730D6E07F00A30E6A /* FirebaseAILogic */; };
+		55F6A67A30D6E07F00A30E6A /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 55F6A67930D6E07F00A30E6A /* FirebaseAuth */; };
+		55F6A67C30D6E07F00A30E6A /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 55F6A67B30D6E07F00A30E6A /* FirebaseCore */; };
+		55F6A6AB30D82F7E00A30E6A /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 55F6A6AA30D82F7E00A30E6A /* Kingfisher */; };
+		55F6A6AD30D82FAE00A30E6A /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 55F6A6AC30D82FAE00A30E6A /* FirebaseAppCheck */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		55F6A65A30D6DE7100A30E6A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -51,6 +59,11 @@
 		55F6A64730D6DE6F00A30E6A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				55F6A6AB30D82F7E00A30E6A /* Kingfisher in Frameworks */,
+				55F6A67830D6E07F00A30E6A /* FirebaseAILogic in Frameworks */,
+				55F6A67C30D6E07F00A30E6A /* FirebaseCore in Frameworks */,
+				55F6A6AD30D82FAE00A30E6A /* FirebaseAppCheck in Frameworks */,
+				55F6A67A30D6E07F00A30E6A /* FirebaseAuth in Frameworks */,
 			);
 		};
 		55F6A65630D6DE7100A30E6A /* Frameworks */ = {
@@ -72,6 +85,7 @@
 				55F6A64C30D6DE6F00A30E6A /* Sillage */,
 				55F6A65C30D6DE7100A30E6A /* SillageTests */,
 				55F6A66630D6DE7100A30E6A /* SillageUITests */,
+				55F6A6A930D82F7E00A30E6A /* Frameworks */,
 				55F6A64B30D6DE6F00A30E6A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -84,6 +98,13 @@
 				55F6A66330D6DE7100A30E6A /* SillageUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		55F6A6A930D82F7E00A30E6A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -103,6 +124,13 @@
 				55F6A64C30D6DE6F00A30E6A /* Sillage */,
 			);
 			name = Sillage;
+			packageProductDependencies = (
+				55F6A67730D6E07F00A30E6A /* FirebaseAILogic */,
+				55F6A67930D6E07F00A30E6A /* FirebaseAuth */,
+				55F6A67B30D6E07F00A30E6A /* FirebaseCore */,
+				55F6A6AA30D82F7E00A30E6A /* Kingfisher */,
+				55F6A6AC30D82FAE00A30E6A /* FirebaseAppCheck */,
+			);
 			productName = Sillage;
 			productReference = 55F6A64A30D6DE6F00A30E6A /* Sillage.app */;
 			productType = "com.apple.product-type.application";
@@ -181,6 +209,10 @@
 			);
 			mainGroup = 55F6A64130D6DE6F00A30E6A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				55F6A6A830D82E4700A30E6A /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 55F6A64B30D6DE6F00A30E6A /* Products */;
 			projectDirPath = "";
@@ -383,11 +415,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -413,11 +448,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -533,6 +571,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
+		};
+		55F6A6A830D82E4700A30E6A /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.17.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		55F6A67730D6E07F00A30E6A /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+		55F6A67930D6E07F00A30E6A /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		55F6A67B30D6E07F00A30E6A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		55F6A6AA30D82F7E00A30E6A /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55F6A6A830D82E4700A30E6A /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		55F6A6AC30D82FAE00A30E6A /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55F6A67630D6E07F00A30E6A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 55F6A64230D6DE6F00A30E6A /* Project object */;
 	validationLevel = 1;
